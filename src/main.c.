@@ -1,0 +1,10 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(void) {
+    printf("PS4 MOD STORE 1.0\n");
+    printf("Welcome to PS4 MOD STORE!\n");
+    printf("GoldHEN 14.02 project\n");
+
+    return 0;
+}
