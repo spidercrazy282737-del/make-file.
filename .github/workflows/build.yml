@@ -1,0 +1,19 @@
+name: PS4 MOD STORE Build
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Scarica progetto
+        uses: actions/checkout@v4
+
+      - name: Verifica file
+        run: |
+          echo "PS4 MOD STORE"
+          ls -la
+          test -f src/main.c
+          test -f Makefile
